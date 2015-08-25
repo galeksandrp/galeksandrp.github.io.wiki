@@ -1,7 +1,9 @@
 https://github.com/travis-ci/travis-web/pull/255
 
-- [x] https://github.com/patrickkettner/travis-ping
+- [ ] https://github.com/patrickkettner/travis-ping
  - [x] check https://github.com/pwmckenna/node-travis-ci
+ - [x] issue
+ - [x] pr
 - [x] https://github.com/metaodi/travis-ping
  - [x] uses `notify.travis-ci.org`
 - [x] https://github.com/nesQuick/hubot-travis-ping
@@ -16,8 +18,8 @@ https://github.com/travis-ci/travis-web/pull/255
 - [x] https://github.com/grosser/travis_cron
  - [x] issue
  - [x] pr
-- [ ] https://github.com/menegazzo/tron-ci
- - [ ] check https://github.com/menegazzo/travispy
+- [x] https://github.com/menegazzo/tron-ci
+ - [x] check https://github.com/menegazzo/travispy, uses `restart`
 - [x] https://github.com/neoascetic/travis-cron
  - [x] issue
 - [x] https://github.com/some-public-token/travis-cron-test
