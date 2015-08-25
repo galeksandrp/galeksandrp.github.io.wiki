@@ -1,5 +1,7 @@
-- [ ] https://github.com/patrickkettner/travis-ping
- - [ ] check https://github.com/pwmckenna/node-travis-ci
+https://github.com/travis-ci/travis-web/pull/255
+
+- [x] https://github.com/patrickkettner/travis-ping
+ - [x] check https://github.com/pwmckenna/node-travis-ci
 - [x] https://github.com/metaodi/travis-ping
  - [x] uses `notify.travis-ci.org`
 - [x] https://github.com/nesQuick/hubot-travis-ping
