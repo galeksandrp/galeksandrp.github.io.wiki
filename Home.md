@@ -1,9 +1,13 @@
-https://github.com/patrickkettner/travis-ping
-https://github.com/metaodi/travis-ping
-https://github.com/nesQuick/hubot-travis-ping
-https://github.com/peterbe/travisified
-https://github.com/kreem007/-kreem07
-
+- [ ] https://github.com/patrickkettner/travis-ping
+ - [ ] check https://github.com/pwmckenna/node-travis-ci
+- [x] https://github.com/metaodi/travis-ping
+ - [x] uses `notify.travis-ci.org`
+- [x] https://github.com/nesQuick/hubot-travis-ping
+ - [x] empty repository
+- [x] https://github.com/peterbe/travisified
+ - [x] notifier
+- [x] https://github.com/kreem007/-kreem07
+ - [x] empty repository
 - [ ] https://github.com/FiloSottile/travis-cron
  - [x] issue
  - [x] pr
